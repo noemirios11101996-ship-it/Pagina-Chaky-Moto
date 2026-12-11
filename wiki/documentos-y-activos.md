@@ -15,6 +15,7 @@
 - Se verificó que cada carpeta contiene `SKILL.md`; se conservaron licencias y referencias disponibles.
 
 ## Activos ya incluidos en el proyecto
+- `public/assets/aistudio/Image_17_dd6f718d.png` — logo cuadrado localizado entre los recursos del proyecto; se conserva intacto y se copió a `public/assets/chaky-motos-logo.png` para usarlo en la web.
 - `public/assets/aistudio/`: incluye PNG y archivos HTML/Markdown exportados de AI Studio. Pendiente de revisión visual y de contenido; no atribuirles usos por su nombre.
 - `src/data/mockData.ts`: datos de sedes, productos, promociones, FAQ y testimonios en código. Contenido del proyecto con autorización pendiente; referencia para localizar, no fuente empresarial verificada.
 

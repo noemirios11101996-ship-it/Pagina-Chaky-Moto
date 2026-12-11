@@ -14,4 +14,5 @@
 - **Comprobación más reciente:** `npm run lint` pasó; `npm run build` terminó correctamente y generó `dist/`. Aún falta revisión visual y prueba manual de enlaces.
 - **Skills:** instaladas y verificadas las cinco indicadas en `Plan de mejora/12-chaky-motos/instalar-skills.md`, bajo `.agents/skills/`; no se ejecutó ningún script de esas skills.
 - **Mayorista:** cotización por WhatsApp confirmada. Se eliminaron los precios y descuentos automáticos por seis unidades del catálogo, detalle, cotizador, inicio y textos empresariales.
+- **Identidad visual:** logo de Chaky Motos integrado en la cabecera y en el espacio principal de inicio desde `public/assets/chaky-motos-logo.png`; fotos propias aún pendientes.
 

@@ -18,7 +18,8 @@ Esta lista mantiene el trabajo pendiente visible y permite continuar desde la ca
 - [x] **Regla mayorista:** la usuaria confirmó que los precios se cotizan por WhatsApp. Se quitaron los cálculos automáticos y se configuraron las dos líneas mayoristas (+57 312 268 7726 y +57 310 500 9513) para todas las sedes; cada formulario permite elegir la línea.
 - [ ] **Catálogo y marcas:** recibir y revisar catálogo, marcas y productos autorizados. `Docs/` está vacía; no presentar datos de muestra como información empresarial confirmada.
 - [ ] **Domicilio local:** definir el valor mínimo de compra para ofrecer domicilio dentro del municipio, o mantener el mensaje de consultar según la compra.
-- [ ] **Identidad visual:** incorporar logo y fotografías propias aprobadas, cuando estén disponibles.
+- [x] **Logo:** se integró en la cabecera y el espacio principal de inicio.
+- [ ] **Fotografías propias:** incorporar fotos del negocio cuando estén disponibles y aprobadas.
 - [ ] **Celular y navegación:** revisar legibilidad, botones, navegación y cotización desde un teléfono.
 - [ ] **Privacidad:** verificar qué datos recoge el sitio y completar aviso/política con datos empresariales confirmados.
 - [ ] **SEO local:** revisar títulos, descripciones, textos alternativos y datos locales para las tres sedes.

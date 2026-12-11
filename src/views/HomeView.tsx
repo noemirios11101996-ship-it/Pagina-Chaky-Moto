@@ -122,18 +122,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
             {/* Right Column: Hero Visual Card */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-surface-container-lowest bg-surface-container">
-                <img
-                  src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1000&q=80"
-                  alt="Taller y Almacén Chaky Motos"
-                  className="w-full h-80 object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-linear-to-t from-primary/90 via-primary/30 to-transparent flex flex-col justify-end p-6 text-white">
+              <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-surface-container-lowest bg-white">
+                <div className="h-72 sm:h-80 flex items-center justify-center bg-white px-8 py-6">
+                  <img
+                    src="/assets/chaky-motos-logo.png"
+                    alt="Logo de Chaky Motos"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+                <div className="bg-primary p-6 text-white">
                   <div className="flex items-center gap-2 mb-2">
                     <span className="px-2.5 py-1 rounded bg-secondary text-white font-bold text-xs uppercase tracking-wider">
-                      Atención Inmediata
+                      Atención en el Cesar
                     </span>
-                    <span className="text-xs text-primary-fixed">Cesar, Colombia</span>
+                    <span className="text-xs text-primary-fixed">La Jagua · La Loma · Chiriguaná</span>
                   </div>
                   <h3 className="font-headline-md font-bold text-white leading-snug">
                     ¿Tienes taller o almacén de motos?

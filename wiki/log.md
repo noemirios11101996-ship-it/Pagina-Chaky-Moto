@@ -78,3 +78,8 @@ fuentes: ["../AGENTS.md", "../package.json", "../src/"]
 ## [2026-11-27] mayorista | Nuevas líneas de contacto
 - La usuaria indicó dos números mayoristas para todas las sedes: +57 312 268 7726 y +57 310 500 9513. El WhatsApp general de cada sede permanece en 311 397 2905.
 - Se agregaron ambas líneas a inicio, formulario de mayoristas y formulario general cuando el tipo de consulta es mayorista. Pendiente validar los destinos en navegador.
+
+## [2026-12-11] identidad visual | Logo en cabecera e inicio
+- Localizado el logo cuadrado de Chaky Motos entre los recursos existentes y copiado con nombre estable a `public/assets/chaky-motos-logo.png`; se conservó el original.
+- Sustituido el ícono genérico de la cabecera por el logo y la foto principal de inicio por una tarjeta con el logo.
+- `npm run lint` y `npm run build` pasaron; la página y el archivo PNG respondieron HTTP 200 en localhost:3000.

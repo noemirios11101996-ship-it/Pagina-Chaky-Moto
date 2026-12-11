@@ -79,11 +79,11 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={() => onNavigate('inicio')}
               className="flex items-center gap-3 text-left group cursor-pointer"
             >
-              <div className="h-11 w-11 rounded-xl bg-surface-container flex items-center justify-center group-hover:bg-primary transition-all shadow-xs">
-                <span className="material-symbols-outlined text-primary group-hover:text-white text-[28px] transition-colors">
-                  two_wheeler
-                </span>
-              </div>
+              <img
+                src="/assets/chaky-motos-logo.png"
+                alt="Logo de Chaky Motos"
+                className="h-12 w-12 object-contain rounded-lg"
+              />
               <div className="flex flex-col">
                 <span className="font-headline-sm text-headline-sm font-extrabold text-primary tracking-tight leading-none group-hover:text-primary-container transition-colors">
                   CHAKY MOTOS
